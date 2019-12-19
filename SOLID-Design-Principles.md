@@ -1,4 +1,4 @@
-_(work in progress) own personal notes about the topic, so do not take is as a source of truth about it !_
+_(work in progress) own personal notes about the topic, so do not take it as a source of truth about it !_
 <br />
 
 # What is SOLID?

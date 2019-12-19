@@ -62,7 +62,7 @@ Have a look at this interesting read about Reducing Coupling by Martin Fowler.
 Anyone writing object-oriented (OO) code regardless of the OO programming language.
 
 ## When should I apply it?
-Are you going to write any code today? Bring SOLID along with, whenever possible.
+Are you going to write any code? Bring SOLID along with, whenever possible.
 
 ## Where should I use it?
 Mainly in OO codebase.

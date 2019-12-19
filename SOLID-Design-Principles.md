@@ -1,0 +1,63 @@
+# What is SOLID?
+**SOLID is an acronym that defines 5 Object-Oriented Design Principles to write better code.**
+
+**SOLID code decouples your codebase and encapsulates it with higher cohesion.**
+
+***
+
+**S - Single Responsibility Principle (SRP)** -> create SMALLER CLASSES
+* Every class should have only one single responsibility and only one reason to change
+* This single responsibility is related to business-context-dependency of that class which will drive the change if the business specification changes
+
+_It promotes high cohesion (coherence/consistency) having only one responsibility and can be used to make sure you have low coupling._
+
+**O - Open-Closed Principle (OCP)** -> think of POLIMORPHISM
+	Your module/class should be open for extension, but closed for modification
+	"C# Properties (Getters/Setters) violate this rule". Really? Let's test it to see it in action!
+	This helps you create well-encapsulated, highly cohesive systems.
+
+**L - Liskov Substitution Principle (LSP)** -> think of POLIMORPHISM
+	Objects in a program should be replaceable with instances of their subclasses with no change to the correctness of the application
+
+**I - Interface Segregation Principle (ISP)** -> create MANY INTERFACES
+	Many client-specific interfaces are better than one general-purpose interface. A client should not be forced to depend/implement an API it does not need it
+	It promotes low coupling, high cohesion and good encapsulation of operations
+
+**D - Dependency Inversion Principle (DIP)**
+	Entities must depend on abstractions not on concretions. It states that:A - The High level module must not depend on the low level module, but they should depend on abstractions.
+	B - Abstractions should not depend on details. Details should depend on abstractions.
+	This helps you to move toward a system that is coupled correctly, and directly influences the system’s encapsulation and cohesion.
+
+## What problems SOLID solves?
+* Strong Coupling
+* Low Cohesion
+* Convoluted codebase in general which is difficult to maintain because of the many bad coding practices in place
+
+Have a look at this interesting read about Reducing Coupling by Martin Fowler.
+
+Why should I care about it?
+Writing SOLID code promotes low coupling of classes, components, services and applications
+Establishes high cohesion between them and
+Provides appropriate encapsulation of the codebase
+
+Who is SOLID for?
+Anyone writing object-oriented (OO) code regardless of the OO programming language.
+
+When should I apply it?
+Are you going to write any code today? Bring SOLID along with, whenever possible.
+
+Where should I use it?
+Mainly in OO codebase.
+
+How should I implement SOLID?
+Right. One principle at a time.
+…examples…
+
+Refs:
+From STUPID to SOLID Code! | Another very good one - Object Calisthenics
+S.O.L.I.D: The First 5 Principles of Object Oriented Design
+S.O.L.I.D. Software Development, One Step at a Time
+SOLID (object-oriented design) - Wikipedia
+S.O.L.I.D, GRASP And Other Basic Principles of Object Oriented Design
+Video - SOLID Principles of Object Oriented Design
+JON SKEET - THE OPEN-CLOSED PRINCIPLE, IN REVIEW

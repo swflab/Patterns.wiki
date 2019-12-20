@@ -74,10 +74,10 @@ _(TBD) let's create some examples later on in this repo_
 <br />
 
 ## References:
-From STUPID to SOLID Code! | Another very good one - Object Calisthenics
-S.O.L.I.D: The First 5 Principles of Object Oriented Design
-S.O.L.I.D. Software Development, One Step at a Time
-SOLID (object-oriented design) - Wikipedia
-S.O.L.I.D, GRASP And Other Basic Principles of Object Oriented Design
-Video - SOLID Principles of Object Oriented Design
-JON SKEET - THE OPEN-CLOSED PRINCIPLE, IN REVIEW
+[From STUPID to SOLID Code!](http://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/) | Another very good one - [Object Calisthenics](http://williamdurand.fr/2013/06/03/object-calisthenics/#9-no-getters/setters/properties)  
+[S.O.L.I.D: The First 5 Principles of Object Oriented Design](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)  
+[S.O.L.I.D. Software Development, One Step at a Time](http://www.codemag.com/article/1001061)  
+[SOLID (object-oriented design) - Wikipedia](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))  
+[S.O.L.I.D, GRASP And Other Basic Principles of Object Oriented Design](https://www.codeproject.com/Articles/1166136/S-O-L-I-D-GRASP-And-Other-Basic-Principles-of-Obje)  
+[Video - SOLID Principles of Object Oriented Design](https://www.youtube.com/watch?v=QqS76DQlwXM)  
+[JON SKEET - THE OPEN-CLOSED PRINCIPLE, IN REVIEW](https://codeblog.jonskeet.uk/2013/03/15/the-open-closed-principle-in-review/)  

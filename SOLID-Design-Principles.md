@@ -52,8 +52,6 @@ This helps you to move toward a system that is coupled correctly, and directly c
 * Convoluted codebase in general which is difficult to maintain because of the many bad coding practices in place
 
 Have a look at this interesting read about [Reducing Coupling](https://martinfowler.com/ieeeSoftware/coupling.pdf) by Martin Fowler.
-[Reducing Coupling](https://martinfowler.com/ieeeSoftware/coupling.pdf){:target="_blank"}
-<a href="https://martinfowler.com/ieeeSoftware/coupling.pdf" target="_blank">Reducing Coupling</a>
 
 ## Why should I care about it?
 * Writing SOLID code promotes **low coupling** of classes, components, services and applications
